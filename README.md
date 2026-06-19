@@ -1,18 +1,14 @@
-# Hi there, I'm kritiroy00 👋
-
-[Short tagline — e.g., "Software developer • Open-source enthusiast • Lifelong learner"]
-
----
+# Hi there, I'm kriti roy 👋
 
 ## About Me
 I'm a software developer passionate about building reliable, maintainable, and user-friendly applications. I enjoy working across the full stack, learning new technologies, and contributing to open-source projects.
 
-- 🔭 I’m currently working on: [Project Name](link-to-project)  
-- 🌱 I’m currently learning: [Technology / Topic]  
+- 🔭 I’m currently working on:([link-to-project](https://github.com/kritiroy00/GitHub-Issues-Tracker-A5))  
+- 🌱 I’m currently learning: Flutter & Dart  
 - 👯 I’m looking to collaborate on: open-source tools, web apps, developer tooling  
 - 💬 Ask me about: backend systems, APIs, frontend engineering, testing, and developer experience  
-- 📫 How to reach me: your.email@example.com | [LinkedIn](https://www.linkedin.com/in/your-profile)  
-- ⚡ Fun fact: Short interesting fact about you
+- 📫 How to reach me: kritiroy400@gmail.com | [LinkedIn](www.linkedin.com/in/kriti-sundar-roy-61b7222b3)  
+
 
 ---
 
@@ -26,9 +22,9 @@ I'm a software developer passionate about building reliable, maintainable, and u
 ## Featured Projects
 > Short descriptions and links to a few projects — include screenshots, demos, or GIFs where helpful.
 
-- [Project One](link) — Short, 1‑line description of what it does and why it matters.
-- [Project Two](link) — Short description; mention technologies used.
-- [Project Three](link) — Short description; include demo or live link if available.
+- [[Project One](link](https://github.com/kritiroy00/Digitools-platform)) — Short, 1‑line description of what it does and why it matters.
+- [[Project Two](link](https://github.com/kritiroy00/Job-Application-Tracker)) — Short description; mention technologies used.
+- [[Project Three](link](https://github.com/kritiroy00/B13-Ass-02)) — Short description; include demo or live link if available.
 
 (For each project, include:
 - Tech stack
@@ -80,18 +76,7 @@ Please add detailed descriptions and keep PRs focused.
 ## Contact & Socials
 - Email: your.email@example.com  
 - GitHub: [@kritiroy00](https://github.com/kritiroy00)  
-- LinkedIn: [Your Name](https://www.linkedin.com/in/your-profile)  
-- Twitter: [@yourhandle](https://twitter.com/yourhandle)
-
----
-
-## Resume / CV
-You can download my resume here: [Resume PDF](link-to-resume) (optional)
-
----
-
-## License
-This profile README and any templates in this repository are available under the MIT License — see the LICENSE file for details.
+- LinkedIn: [Your Name]www.linkedin.com/in/kriti-sundar-roy-61b7222b3)  
 
 ---
 
