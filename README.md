@@ -1,4 +1,4 @@
-# Hi there, I'm kriti roy 👋
+# Hi there, I'm Kriti Roy 👋
 
 ## About Me
 I'm a software developer passionate about building reliable, maintainable, and user-friendly applications. I enjoy working across the full stack, learning new technologies, and contributing to open-source projects.
